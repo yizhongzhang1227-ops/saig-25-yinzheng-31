@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="desk" content="__TOKEN__" />
+    <meta name="guide-mode" content="__GUIDE_MODE__" />
+    <title>印证 3.1 · 五层溯源</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/studio.css" />
+    <link rel="stylesheet" href="/trace.css" />
+    <script defer src="/trace.js"></script>
+    <link rel="stylesheet" href="/release.css"><script defer src="/release.js"></script><script defer src="/studio.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <button class="brand" data-act="start" aria-label="印证首页">
+        <svg viewBox="0 0 46 46" width="42" height="42" fill="none">
+          <rect x="1" y="1" width="44" height="44" rx="12" fill="var(--verm)" />
+          <g stroke="#fff5df" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+            <circle cx="21" cy="21" r="12" />
+            <path d="M30 30L37 37M16 21l3.3 3.3L26 17M9 33h10m-7 4h13" />
+          </g>
+        </svg>
+        <span>印证<small>YINZHENG</small></span
+        ><em>文创审稿室　3.1</em>
+      </button>
+      <nav>
+        <button data-act="start">首页</button><button data-act="home">作品自查</button
+        ><button data-act="trace">五层溯源</button><button data-act="register">来源台账</button
+        ><button data-act="report">检查报告</button>
+      <button data-act="judge">导师验收</button></nav>
+      <div class="navend">
+        <ui-appearance></ui-appearance
+        ><button
+          data-act="help"
+          class="icon"
+          title="使用说明与模型"
+          aria-label="使用说明与模型"
+          id="help"
+        ></button>
+        <button class="dark" data-act="import" id="import">导入图片</button>
+        <button class="dark" data-act="guide" aria-label="问印证" id="guide">
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M21 11a9 9 0 0 1-12 8.5L3 21l1.7-5.6A9 9 0 1 1 21 11Z" />
+            <path d="M8 11h.01m4 0h.01m4 0h.01" /></svg
+          >问印证
+        </button>
+      </div>
+    </header>
+    <div id="strip"></div>
+    <main id="main"><div class="loading">正在读取本机作品库…</div></main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="drop" hidden>松开鼠标，新建检查批次</div>
+    <input id="picker" type="file" accept="image/png,image/jpeg,image/webp,image/heic,image/heif,.heic,.heif,.webp" multiple hidden />
+  </body>
+</html>
